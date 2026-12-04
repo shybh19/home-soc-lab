@@ -13,12 +13,12 @@ Default Windows event logging is limited. **Sysmon** (Microsoft Sysinternals) ca
 Run in PowerShell as administrator on the Windows victim VM:
 
 ```powershell
-mkdir C:\\Sysmon
-cd C:\\Sysmon
+mkdir C:\Sysmon
+cd C:\Sysmon
 Invoke-WebRequest -Uri https://download.sysinternals.com/files/Sysmon.zip -OutFile Sysmon.zip
 Expand-Archive Sysmon.zip -DestinationPath .
 Invoke-WebRequest -Uri https://raw.githubusercontent.com/SwiftOnSecurity/sysmon-config/master/sysmonconfig-export.xml -OutFile sysmonconfig.xml
-.\\Sysmon64.exe -accepteula -i sysmonconfig.xml
+.\Sysmon64.exe -accepteula -i sysmonconfig.xml
 ```
 
 The **SwiftOnSecurity sysmon-config** was used as the detection configuration â€” a well-known, widely used community baseline that logs high-value security events without excessive noise.
@@ -27,12 +27,12 @@ The **SwiftOnSecurity sysmon-config** was used as the detection configuration â€
 
 ## Connecting Sysmon to the Wazuh Agent
 
-Added to `C:\\Program Files (x86)\\ossec-agent\\ossec.conf`, just above the closing `</ossec\_config>` tag:
+Added to `C:\Program Files (x86)\ossec-agent\ossec.conf`, just above the closing `</ossec_config>` tag:
 
 ```xml
 <localfile>
   <location>Microsoft-Windows-Sysmon/Operational</location>
-  <log\_format>eventchannel</log\_format>
+  <log_format>eventchannel</log_format>
 </localfile>
 ```
 
