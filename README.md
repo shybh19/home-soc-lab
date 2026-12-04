@@ -47,9 +47,9 @@ All machines run on an isolated VirtualBox NAT Network, separate from the host m
 
 ## Incident Reports
 
-- [01 — Hydra Brute-Force Attack Detection](incident-reports/01-hydra-bruteforce.md) (includes full incident lifecycle: detection, containment, eradication, recovery, and lessons learned)
-- [02 — Local Failed Logon (Wrong Password)](incident-reports/02-wrong-password-local-logon.md)
-- [Ticket SOC-001](incident-reports/ticket-01.md) — simulated ticket for the Hydra incident
+- [01 — Hydra Brute-Force Attack Detection](incident-reports/01-hydra-bruteforce/01-hydra-bruteforce.md) (includes full incident lifecycle: detection, containment, eradication, recovery, and lessons learned)
+- [02 — Local Failed Logon (Wrong Password)](incident-reports/02-wrong-password-local-logon/02-wrong-password-local-logon.md)
+- [Ticket SOC-001](incident-reports/01-hydra-bruteforce/ticket-01.md) — simulated ticket for the Hydra incident
 
 ## Notes
 
